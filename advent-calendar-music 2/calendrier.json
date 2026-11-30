@@ -1,0 +1,242 @@
+[
+  {
+    "jour": 1,
+    "style": "Ludovico Einaudi (piano minimaliste)",
+    "theme": "La gratitude",
+    "message": "Dire merci à ceux qui nous entourent, même pour les petites choses.",
+    "ambiance": "piano doux, cordes en fond, tempo lent",
+    "fichier_fiche": "jours/jour-01.md",
+    "fichier_audio": "musiques/jour-01.mp3",
+    "termine": false
+  },
+  {
+    "jour": 2,
+    "style": "Daft Punk (électro festive)",
+    "theme": "Le partage",
+    "message": "Ce qu'on partage grandit, ce qu'on garde pour soi rétrécit.",
+    "ambiance": "synthés vintage, groove dansant, énergique",
+    "fichier_fiche": "jours/jour-02.md",
+    "fichier_audio": "musiques/jour-02.mp3",
+    "termine": false
+  },
+  {
+    "jour": 3,
+    "style": "Yann Tiersen (Amélie Poulain)",
+    "theme": "L'émerveillement",
+    "message": "S'étonner des petites merveilles du quotidien.",
+    "ambiance": "accordéon, piano, clochettes, tempo léger",
+    "fichier_fiche": "jours/jour-03.md",
+    "fichier_audio": "musiques/jour-03.mp3",
+    "termine": false
+  },
+  {
+    "jour": 4,
+    "style": "Bon Iver (folk atmosphérique)",
+    "theme": "L'écoute",
+    "message": "Prendre le temps d'écouter vraiment l'autre.",
+    "ambiance": "voix feutrées, guitare, nappes chaudes",
+    "fichier_fiche": "jours/jour-04.md",
+    "fichier_audio": "musiques/jour-04.mp3",
+    "termine": false
+  },
+  {
+    "jour": 5,
+    "style": "Stevie Wonder (soul/funk lumineuse)",
+    "theme": "La joie",
+    "message": "La joie se multiplie quand on la partage.",
+    "ambiance": "cuivres, basse groovy, tempo entraînant",
+    "fichier_fiche": "jours/jour-05.md",
+    "fichier_audio": "musiques/jour-05.mp3",
+    "termine": false
+  },
+  {
+    "jour": 6,
+    "style": "Max Richter (néoclassique ambient)",
+    "theme": "La patience",
+    "message": "Les plus belles choses prennent du temps.",
+    "ambiance": "cordes, piano, textures ambient, tempo très lent",
+    "fichier_fiche": "jours/jour-06.md",
+    "fichier_audio": "musiques/jour-06.mp3",
+    "termine": false
+  },
+  {
+    "jour": 7,
+    "style": "Pharrell Williams (pop solaire)",
+    "theme": "L'optimisme",
+    "message": "Même dans le froid de l'hiver, on peut choisir de voir la lumière.",
+    "ambiance": "claps, cuivres, voix chaleureuse, tempo vif",
+    "fichier_fiche": "jours/jour-07.md",
+    "fichier_audio": "musiques/jour-07.mp3",
+    "termine": false
+  },
+  {
+    "jour": 8,
+    "style": "Explosions in the Sky (post-rock instrumental)",
+    "theme": "Le courage",
+    "message": "Oser avancer même quand on a peur.",
+    "ambiance": "guitares en crescendo, batterie progressive",
+    "fichier_fiche": "jours/jour-08.md",
+    "fichier_audio": "musiques/jour-08.mp3",
+    "termine": false
+  },
+  {
+    "jour": 9,
+    "style": "Édith Piaf (chanson française)",
+    "theme": "L'amour familial",
+    "message": "La famille est un refuge, où qu'on aille.",
+    "ambiance": "accordéon, voix expressive, orchestre léger",
+    "fichier_fiche": "jours/jour-09.md",
+    "fichier_audio": "musiques/jour-09.mp3",
+    "termine": false
+  },
+  {
+    "jour": 10,
+    "style": "Hans Zimmer (musique de film épique)",
+    "theme": "L'entraide",
+    "message": "Ensemble, on va plus loin que seul.",
+    "ambiance": "cordes amples, percussions, montée en puissance",
+    "fichier_fiche": "jours/jour-10.md",
+    "fichier_audio": "musiques/jour-10.mp3",
+    "termine": false
+  },
+  {
+    "jour": 11,
+    "style": "Norah Jones (jazz feutré)",
+    "theme": "Le calme",
+    "message": "S'accorder une pause et respirer, c'est déjà prendre soin de soi.",
+    "ambiance": "piano jazz, contrebasse, voix douce, tempo lent",
+    "fichier_fiche": "jours/jour-11.md",
+    "fichier_audio": "musiques/jour-11.mp3",
+    "termine": false
+  },
+  {
+    "jour": 12,
+    "style": "The Beatles (pop rétro joyeuse)",
+    "theme": "L'amitié",
+    "message": "Un bon ami rend les jours difficiles plus légers.",
+    "ambiance": "guitares, harmonies vocales, tempo moyen",
+    "fichier_fiche": "jours/jour-12.md",
+    "fichier_audio": "musiques/jour-12.mp3",
+    "termine": false
+  },
+  {
+    "jour": 13,
+    "style": "Ólafur Arnalds (piano/électro nordique)",
+    "theme": "L'espoir",
+    "message": "Même la nuit la plus longue finit par laisser place au jour.",
+    "ambiance": "piano, textures électroniques douces, tempo lent",
+    "fichier_fiche": "jours/jour-13.md",
+    "fichier_audio": "musiques/jour-13.mp3",
+    "termine": false
+  },
+  {
+    "jour": 14,
+    "style": "Earth, Wind & Fire (funk festif)",
+    "theme": "La célébration",
+    "message": "Célébrer ensemble ce qui nous rassemble.",
+    "ambiance": "cuivres, choeurs, groove dansant",
+    "fichier_fiche": "jours/jour-14.md",
+    "fichier_audio": "musiques/jour-14.mp3",
+    "termine": false
+  },
+  {
+    "jour": 15,
+    "style": "Erik Satie (piano minimaliste)",
+    "theme": "La simplicité",
+    "message": "Le bonheur se cache souvent dans les choses simples.",
+    "ambiance": "piano seul, épuré, tempo libre",
+    "fichier_fiche": "jours/jour-15.md",
+    "fichier_audio": "musiques/jour-15.mp3",
+    "termine": false
+  },
+  {
+    "jour": 16,
+    "style": "Vangelis (synthé planant)",
+    "theme": "La curiosité",
+    "message": "Chaque découverte commence par une question.",
+    "ambiance": "nappes synthés, arpèges, tempo moyen",
+    "fichier_fiche": "jours/jour-16.md",
+    "fichier_audio": "musiques/jour-16.mp3",
+    "termine": false
+  },
+  {
+    "jour": 17,
+    "style": "Aretha Franklin (soul puissante)",
+    "theme": "Le respect",
+    "message": "Respecter les autres, c'est se respecter soi-même.",
+    "ambiance": "voix puissante, orgue, section rythmique soul",
+    "fichier_fiche": "jours/jour-17.md",
+    "fichier_audio": "musiques/jour-17.mp3",
+    "termine": false
+  },
+  {
+    "jour": 18,
+    "style": "Joe Hisaishi (musique de film japonaise)",
+    "theme": "L'émotion partagée",
+    "message": "Pleurer ou rire ensemble rapproche plus que les mots.",
+    "ambiance": "orchestre, piano, mélodie lyrique, tempo moyen",
+    "fichier_fiche": "jours/jour-18.md",
+    "fichier_audio": "musiques/jour-18.mp3",
+    "termine": false
+  },
+  {
+    "jour": 19,
+    "style": "Jack Johnson (folk acoustique ensoleillée)",
+    "theme": "La gratitude envers la nature",
+    "message": "Prendre soin de la nature, c'est prendre soin de nous.",
+    "ambiance": "guitare acoustique, percussions légères, tempo détendu",
+    "fichier_fiche": "jours/jour-19.md",
+    "fichier_audio": "musiques/jour-19.mp3",
+    "termine": false
+  },
+  {
+    "jour": 20,
+    "style": "Clint Mansell (minimalisme orchestral)",
+    "theme": "La persévérance",
+    "message": "Chaque pas compte, même les plus petits.",
+    "ambiance": "cordes répétitives, montée en intensité progressive",
+    "fichier_fiche": "jours/jour-20.md",
+    "fichier_audio": "musiques/jour-20.mp3",
+    "termine": false
+  },
+  {
+    "jour": 21,
+    "style": "Michael Jackson (pop/funk énergique)",
+    "theme": "Le dépassement de soi",
+    "message": "Devenir meilleur, un jour après l'autre.",
+    "ambiance": "groove funky, cuivres, tempo dynamique",
+    "fichier_fiche": "jours/jour-21.md",
+    "fichier_audio": "musiques/jour-21.mp3",
+    "termine": false
+  },
+  {
+    "jour": 22,
+    "style": "Agnes Obel (chant/piano intimiste)",
+    "theme": "La tendresse",
+    "message": "Un geste tendre peut changer une journée entière.",
+    "ambiance": "piano, voix feutrée, cordes discrètes, tempo lent",
+    "fichier_fiche": "jours/jour-22.md",
+    "fichier_audio": "musiques/jour-22.mp3",
+    "termine": false
+  },
+  {
+    "jour": 23,
+    "style": "John Williams (musique de film orchestrale)",
+    "theme": "L'émerveillement collectif",
+    "message": "La magie de Noël, c'est surtout la magie d'être ensemble.",
+    "ambiance": "orchestre complet, thème mémorable, tempo moyen à ample",
+    "fichier_fiche": "jours/jour-23.md",
+    "fichier_audio": "musiques/jour-23.mp3",
+    "termine": false
+  },
+  {
+    "jour": 24,
+    "style": "Sufjan Stevens (folk orchestrale de Noël)",
+    "theme": "La paix",
+    "message": "Souhaiter la paix et la douceur à tous, sans exception.",
+    "ambiance": "cordes, choeurs, instruments de Noël, tempo doux",
+    "fichier_fiche": "jours/jour-24.md",
+    "fichier_audio": "musiques/jour-24.mp3",
+    "termine": false
+  }
+]
